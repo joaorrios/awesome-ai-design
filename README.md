@@ -88,6 +88,9 @@ Living docs and style packs aimed at agents (DESIGN.md / agent UI chrome).
 - [Annnimate](https://annnimate.com/animations) — GSAP animation components for React and Vue.
 - [Prompt Motion](https://prompt-motion.com/) — Collection of motion videos made with Claude Opus, with the prompts and skills behind them.
 - [Paper Animation](https://paperanimation.ai) — Turns AI images into paper-cut style animations.
+- [web-kits](https://github.com/raphaelsalaja/web-kits) ![Stars](https://img.shields.io/badge/stars-614-blue) — Interface packages for the web: declarative audio synthesis, iOS-style progressive blur, Apple springs and genie, motion blur for DOM elements.
+- [Calligraph](https://calligraph.raphaelsalaja.com/) — Fluid text transitions powered by Motion.
+- [Cambio](https://cambio.raphaelsalaja.com/) — Shared animation component for React.
 
 ## Typography & icons
 
@@ -160,6 +163,7 @@ Copy-paste component collections and UI kits built for (or working great with) A
 - [Bencho](https://bencho.dev/) — Interactive React components and micro-interactions.
 - [Hyperiux Vault](https://vault.hyperiux.com/) — React and Next.js interaction effects.
 - [UI Maxxing](https://uimaxx.ing/) — UI component library.
+- [Toldo](https://toldo.vercel.app/) — Dialog component for React.
 
 ## Icons & micro-interactions
 
@@ -197,6 +201,7 @@ Skills, rules files, and "design languages" that teach Claude Code / Cursor / Co
   - [dimensional-drawing-motion](https://github.com/enesozturk/dimensional-drawing/blob/main/skills/dimensional-drawing-motion/SKILL.md) — Turns a sheet into a ~10 s film, via Claude's Motion artifact or a headless Playwright + ffmpeg adapter.
 - [tastemaker](https://github.com/codeswithroh/tastemaker) ![Stars](https://img.shields.io/badge/stars-179-blue) — Claude Code skill that grounds generated UI in real reference images plus a persistent per-developer taste profile.
 - [designer-skills](https://github.com/julianoczkowski/designer-skills) ![Stars](https://img.shields.io/badge/stars-526-blue) — Skills that encode design process so AI follows a structured path instead of random output.
+- [raphaelsalaja/skills](https://github.com/raphaelsalaja/skills) ![Stars](https://img.shields.io/badge/stars-84-blue) — Agent skills for building interfaces: principles (scope, restraint, motion, states, overlays) and procedures (verify, match, deconstruct); every rule pairs the broken line with its fix ([raphaelsalaja.com/skills](https://www.raphaelsalaja.com/skills)).
 - [work-with-design-systems](https://github.com/natdexterra/work-with-design-systems) ![Stars](https://img.shields.io/badge/stars-50-blue) — Inspect, build, or extend Figma design systems from Claude Code, with WCAG checks and token sync.
 
 ## AI-native design tools
@@ -222,6 +227,7 @@ Published references, living documents, and hand-authored guidelines that descri
 
 - [Web Interface Guidelines](https://interfaces.rauno.me/) — Open, periodically-updated checklist of the small details that make a good web interface: typography, motion, touch, accessibility, and optimization rules worth handing to any coding agent.
 - [Inspora](https://www.inspora.design/) — Curated design inspiration gallery, refreshed hourly across Web, Branding, Product, Motion, Illustration, 3D, and Print ([inspora.design](https://www.inspora.design/)).
+- [userinterface.wiki](https://www.userinterface.wiki/) — Free, open living manual of interface articles, patterns and practices, with interactive demos.
 
 ## Inbox
 
