@@ -220,6 +220,7 @@ Design tools built around AI agents, or rebuilt so agents can operate them direc
 - [Modulify](https://modulify.ai) — AI site/app builder with free cloneable templates at `/templates`.
 - [One Prompt Design](https://onepromptdesign.com) — Curated AI image prompts for designers.
 - [designer-notes](https://github.com/arturnbull/designer-notes) ![Stars](https://img.shields.io/badge/stars-7-blue) — Pin comments like in design tools, then hand off to Claude Code to apply the changes.
+- [Kite (kite.new)](https://kite.new) — Agent-first design tool where humans and AI agents edit the same HTML/CSS canvas; hosted MCP server.
 
 ## UI design references & guidelines
 
