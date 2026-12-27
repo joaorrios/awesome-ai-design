@@ -70,6 +70,7 @@ Single-pattern inspiration when the occasion is explicit (hero, nav, CTA, landin
 - [Charco](https://charco.design) — Premium design assets including 3D shapes and gradients.
 - [Awwwards](https://www.awwwards.com/) — Ranked web design.
 - [Hoverstat.es](https://hoverstat.es/) — Experimental web projects.
+- [Refto Explore](https://refto.one/explore) — Real websites and interfaces, filterable by category, style and page section. Free; the full list needs an account.
 - [Wonderlist](https://wonderlist.design) — Premium Figma website design packs.
 - [Wedoflow](https://wedoflow.com) — Premium Webflow website templates.
 
