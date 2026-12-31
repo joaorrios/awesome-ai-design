@@ -91,6 +91,7 @@ Living docs and style packs aimed at agents (DESIGN.md / agent UI chrome).
 - [web-kits](https://github.com/raphaelsalaja/web-kits) ![Stars](https://img.shields.io/badge/stars-614-blue) — Interface packages for the web: declarative audio synthesis, iOS-style progressive blur, Apple springs and genie, motion blur for DOM elements.
 - [Calligraph](https://calligraph.raphaelsalaja.com/) — Fluid text transitions powered by Motion.
 - [Cambio](https://cambio.raphaelsalaja.com/) — Shared animation component for React.
+- [Transitions.dev Design System skill](https://github.com/Jakubantalik/transitions.dev/tree/main/skills/transitions-ds) — Scans a component system and proposes motion recipes, tokens, and state rules for smoother, more consistent interactions; part of [Transitions.dev](https://transitions.dev/).
 
 ## Typography & icons
 
@@ -164,6 +165,7 @@ Copy-paste component collections and UI kits built for (or working great with) A
 - [Hyperiux Vault](https://vault.hyperiux.com/) — React and Next.js interaction effects.
 - [UI Maxxing](https://uimaxx.ing/) — UI component library.
 - [Toldo](https://toldo.vercel.app/) — Dialog component for React.
+- [AI DIAL UI Kit](https://github.com/epam/ai-dial-ui-kit) — Production-ready React component library for AI DIAL interfaces, with an MCP server that helps agents discover components and types.
 
 ## Icons & micro-interactions
 
@@ -175,6 +177,7 @@ Animated icons and small-scale interaction polish.
 - [transitions.dev](https://github.com/Jakubantalik/transitions.dev) ![Stars](https://img.shields.io/badge/stars-3.2k-blue) — The most essential transitions for web apps, shipped as a skill for agents + Refine tool.
 - [kinetics](https://github.com/ckissi/kinetics) ![Stars](https://img.shields.io/badge/stars-526-blue) — Library of interface animations built on spring physics instead of fixed-duration easing ([kinetics.colorion.co](https://kinetics.colorion.co)).
 - [MicroKit](https://microkit.co/) — Copy-paste micro-interactions.
+- [Kigen Color](https://kigen.design/color) — Free color-scale generator with contrast checks and Tailwind/CSS token export; part of [Kigen](https://kigen.design/) by Overlayz Studio.
 
 ## Design skills for coding agents
 
@@ -203,6 +206,8 @@ Skills, rules files, and "design languages" that teach Claude Code / Cursor / Co
 - [designer-skills](https://github.com/julianoczkowski/designer-skills) ![Stars](https://img.shields.io/badge/stars-526-blue) — Skills that encode design process so AI follows a structured path instead of random output.
 - [raphaelsalaja/skills](https://github.com/raphaelsalaja/skills) ![Stars](https://img.shields.io/badge/stars-84-blue) — Agent skills for building interfaces: principles (scope, restraint, motion, states, overlays) and procedures (verify, match, deconstruct); every rule pairs the broken line with its fix ([raphaelsalaja.com/skills](https://www.raphaelsalaja.com/skills)).
 - [work-with-design-systems](https://github.com/natdexterra/work-with-design-systems) ![Stars](https://img.shields.io/badge/stars-50-blue) — Inspect, build, or extend Figma design systems from Claude Code, with WCAG checks and token sync.
+- [Agentation](https://github.com/benjitaylor/agentation) — Agent-agnostic visual feedback tool: annotate UI elements and give coding agents structured selectors and context.
+- [showcase-ui](https://github.com/noemuch/skills/tree/main/skills/showcase-ui) — Films a real component, pattern, or screen as a short presentation video; part of [noemuch/skills](https://github.com/noemuch/skills).
 
 ## AI-native design tools
 
@@ -227,6 +232,7 @@ Published references, living documents, and hand-authored guidelines that descri
 
 - [Web Interface Guidelines](https://interfaces.rauno.me/) — Open, periodically-updated checklist of the small details that make a good web interface: typography, motion, touch, accessibility, and optimization rules worth handing to any coding agent.
 - [Inspora](https://www.inspora.design/) — Curated design inspiration gallery, refreshed hourly across Web, Branding, Product, Motion, Illustration, 3D, and Print ([inspora.design](https://www.inspora.design/)).
+- [StyleMoth](https://stylemoth.com/) — Website-inspired design systems, design tokens, and guides for coding agents, with a free starter collection.
 - [userinterface.wiki](https://www.userinterface.wiki/) — Free, open living manual of interface articles, patterns and practices, with interactive demos.
 
 ## Inbox
