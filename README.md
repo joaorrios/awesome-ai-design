@@ -83,6 +83,7 @@ Living docs and style packs aimed at agents (DESIGN.md / agent UI chrome).
 
 - [60fps.design](https://60fps.design/) — UI animation inspiration.
 - [Design Spells](https://designspells.com/) — Gallery of interface micro-interactions and small UI details ("design details that feel like magic").
+- [posts.design — Aave sound interactions](https://posts.design/ana-the-sound-of-an-action-should-match-2026-12-30) — Short video showing how UI sounds can signal an action's importance; a practical reference for matching sound weight to interaction weight.
 - [Motion (Zajno)](https://motion.zajno.com/) — Illustrated primer of UI animation principles: easing, offset and delay, fade, morph, and masking.
 - [Motion in Design](https://www.motionin.design/) — Catalog of interactive web sections built around scroll, hover, and cinematic motion.
 - [Annnimate](https://annnimate.com/animations) — GSAP animation components for React and Vue.
